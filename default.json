@@ -40,6 +40,10 @@
 		{
 			"matchPackageNames": ["regle", "@regle/*"],
 			"groupName": "regle"
+		},
+		{
+			"matchUpdateTypes": ["replacement"],
+			"minimumReleaseAgeBehaviour": "timestamp-optional"
 		}
 	]
 }
